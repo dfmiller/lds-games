@@ -566,12 +566,14 @@
   // ---------- Install ----------
 
   const installBtn = document.getElementById("install");
+  const shareBtn = document.getElementById("share");
   let installPrompt = null;
 
   window.addEventListener("beforeinstallprompt", (event) => {
     event.preventDefault();
     installPrompt = event;
     installBtn.hidden = false;
+    shareBtn.hidden = true;
   });
 
   installBtn.addEventListener("click", async () => {
@@ -580,11 +582,13 @@
     await installPrompt.userChoice;
     installPrompt = null;
     installBtn.hidden = true;
+    shareBtn.hidden = false;
   });
 
   window.addEventListener("appinstalled", () => {
     installPrompt = null;
     installBtn.hidden = true;
+    shareBtn.hidden = false;
   });
 
   if ("serviceWorker" in navigator) {
