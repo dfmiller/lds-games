@@ -19,10 +19,10 @@ Put your own hero images in `images/` and point `image` at them. Landscape image
 ## Run it locally
 
 ```sh
-python3 -m http.server 8080
+python server.py
 ```
 
-Open http://localhost:8080. Service workers only run on `localhost` or HTTPS, so opening `index.html` straight from disk shows the page but not the install features.
+Open http://localhost:8080. The local server rewrites extensionless URLs to their `.html` files. Service workers only run on `localhost` or HTTPS, so opening `index.html` straight from disk shows the page but not the install features.
 
 ## Deploy
 

@@ -1,22 +1,26 @@
 // Bump CACHE when you change any cached file so installed copies pick up the update.
-const CACHE = "app-showcase-v2";
+const CACHE = "lds-games-v5";
 
 const SHELL = [
   "./",
   "index.html",
   "styles.css",
-  "apps.js",
-  "app.js",
-  "vercel-analytics.js",
+  "apps.js?v=5",
+  "app.js?v=5",
+  "vercel-analytics.js?v=3",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/maskable-512.png",
   "icons/apple-touch-icon.png",
-  "images/tally.svg",
-  "images/fieldnotes.svg",
-  "images/trailhead.svg",
-  "images/mixdown.svg"
+  "images/books.png",
+  "images/crosswords.png",
+  "images/jigsaws.png",
+  "images/photopuzzle.png",
+  "images/quest.png",
+  "images/quotequest.png",
+  "images/standardworks.png",
+  "images/wordsearch.png"
 ];
 
 self.addEventListener("install", (event) => {

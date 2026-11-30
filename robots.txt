@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lds-games.vercel.app/sitemap.xml

@@ -4,7 +4,7 @@
   "description": "A full-screen carousel that highlights a set of apps",
   "private": true,
   "scripts": {
-    "dev": "python3 -m http.server 8080",
+    "dev": "python server.py",
     "lint": "echo 'No linter configured'"
   },
   "keywords": [
