@@ -45,7 +45,7 @@ AND|Used to connect words, clauses, or sentences
 ANDREW|Brother of Simon Peter and one of the Twelve Apostles
 ANGELS|Heavenly messengers
 ANGER|Display of temper, figuratively displayed as fire
-ANNA|An elderly Jewish woman who prophesied about Jesus at the Temple of Jerusalem
+ANNA|An elderly Jewish woman who prophesied about Jesus at the Temple of Jerusalem
 ANNAS|A man of great influence in the Sanhedrin to whom Jesus was brought
 ANOINT|Place oil on a person's head as part of a special blessing or ordinance
 ANOINTED|The Lord has ... me to preach to the poor'
@@ -110,7 +110,7 @@ BEING|To exist or one who exists
 BELIAL|Worthless. Sometimes translated 'wicked'
 BELIEF|What you accept as true
 BELIEVE|Have faith in someone or to accept something as true
-BELOVED|John the ...
+BELOVED|The apostle, John the ...
 BELSHAZZAR|Son and successor of Nebuchadnezzar
 BENEDICTION|Closing prayer
 BENEVOLENT|Well meaning and kindly
@@ -132,7 +132,7 @@ BLEMISH|Small mark or flaw that spoils the appearance of something
 BLESSING|Favor from God
 BLOOD|Shed for the remission of sins
 BOAT|Small vessel propelled on water by oars or sails
-BOAZ|Wealthy landowner of Bethlehem who married Ruth
+BOAZ|Wealthy landowner of Bethlehem who married Ruth
 BODY|Mortal, physical structure of flesh and bones
 BOOK|Written or printed work of pages fastened together along one side
 BOOKOFMORMON|The keystone of our religion
@@ -156,7 +156,7 @@ CALL|Ask someone to accept a church assignment
 CALLED|Many are ... but few are chosen
 CALLING|Church assignment
 CALVARY|Where Christ was crucified
-CAMP|Temporary accommodations of the children of Israel
+CAMP|Temporary accommodations of the children of Israel
 CAN|Have the opportunity or possibility to
 CANA|Where Christ turned water into wine
 CANON|Recognized, authoritative collection of sacred books
@@ -216,7 +216,7 @@ CURE|Relieve of the symptoms of a disease or condition
 CURELOMS|Unknown useful animals mentioned in the Book of Mormon
 CYRUS|King of Persia who allowed the Jews to return to Jerusalem
 DAMASCUS|Ancient city of Syria mentioned frequently in the scriptures
-DAN|Fifth son of Jacob with Bilhah and founder of Israelite Tribe
+DAN|Fifth son of Jacob with Bilhah and founder of Israelite Tribe
 DANIEL|Was thrown into a lions den
 DARIUS|King of the Medes who reigned in Babylon after the death of Belshazzar
 DARK|Absence of light
@@ -233,7 +233,7 @@ DEDICATED|Exclusively allocated to or intended for a particular service
 DEEM|Regard or consider in a specified way
 DEEP|Extending far down from the top or surface; the sea
 DELILAH|Philistine woman who deceived and betrayed Samson
-DELIVERER|He who rescues us from harm or danger
+DELIVERER|He who rescues us from harm or danger
 DESERET|A Jaredite word meaning 'honey bee'
 DEUTERONOMY|Old Testament book, name of which means 'repetition of the law'
 DEVIL|Slanderer, demon, adversary
@@ -250,13 +250,13 @@ DISTRICT|Medium size division in a mission
 DIVINE|Godly
 DOCTRINE|A belief or set of beliefs
 DOOR|I stand at the ... and knock
-DOTH|Archaic third person singular present of do
+DOTH|Archaic third person singular present of do
 DOUBT|A feeling of uncertainty or lack of conviction
 DOVE|Sign by which John the Baptist recognized the Messiah
 DOWN|Toward or in a lower place or position
 DRAW|Take or obtain liquid from a container or receptacle
 DREAMS|Visions in the night
-DREGS|Sediment in wine or other beverages
+DREGS|Sediment in wine or other beverages
 DUTY|Commitment or expectation to perform some action
 EACH|Every one of many, regarded and identified separately
 EAR|Symbolic of a person's ability to hear and understand
@@ -295,7 +295,7 @@ ESTEEM|To regard someone or something as having worth and value
 ESTHER|Brave woman who risked her life to save the Jewish people
 ETERNAL|The kind of life Heavenly Father lives
 ETHER|The last Jaredite prophet in the Book of Mormon
-EUPHRATES|The longest river of Western Asia
+EUPHRATES|The longest river of Western Asia
 EVANGELIST|Another name for a patriarch
 EVE|Mother of all living
 EVERLASTING|Continuing forever
@@ -342,7 +342,7 @@ FRIEND|Church magazine for children
 FULFILL|To bring to pass
 FULL|Containing or holding much or many
 GABRIEL|Angel who appeared to Mary, the mother of Jesus
-GAD|Seventh son of Jacob with Zilpah, founder of the Israelite Tribe
+GAD|Seventh son of Jacob with Zilpah, founder of the Israelite Tribe
 GADIANTON|Leader of band of Nephite robbers
 GALILEE|Location of much of Christ's earthly ministry
 GALL|Something bitter or disagreeable, an obsolete term for bile
@@ -459,7 +459,7 @@ JERICHO|Walled city destroyed when trumpets were blown
 JERUSALEM|Major city in Israel where the temple was located
 JESSE|Father of David and ancestor of Christ and all the kings of Judah
 JESUS|Name meaning rescue, deliver, or salvation
-JETHRO|Moses' father-in-law, the priest or prince of Midian
+JETHRO|Moses' father-in-law, the priest or prince of Midian
 JEZEBEL|Wicked wife of King Ahab
 JOB|He had many afflictions including boils
 JOHN|He is known as 'The Beloved'
@@ -467,8 +467,8 @@ JONAH|He was swallowed by a big fish
 JONATHAN|A son of Saul, king of Israel who was a close friend of David
 JORDAN|River where Christ was baptized
 JOSEPH|Was sold into Egypt by his jealous brothers
-JOSHUA|He became the leader of the Israelite tribes after Moses
-JOT|The smallest letter or stroke of any writing
+JOSHUA|He became the leader of the Israelite tribes after Moses
+JOT|The smallest letter or stroke of any writing
 JOY|Great happiness
 JST|Joseph Smith Translation, abv.
 JUDAH|Tribe of Israel that occupied Jerusalem
@@ -578,7 +578,7 @@ MORONI|Last record keeper in the Book of Mormon
 MORONIHAH|Son of Captain Moroni
 MORTAL|Subject to death
 MORTALITY|Time of learning, testing, and preparation to be worthy of eternal life
-MOSES|The law giver'
+MOSES|Led the Israelites out of Egypt
 MOSIAH|Led the righteous Nephites away from Lehi-Nephi
 MOTHER|Sacred title referring to a woman who bears or adopts children
 MOURN|Feel or show deep sorrow or regret
@@ -611,7 +611,7 @@ NOBLE|Having or showing fine personal qualities or high moral principles and ide
 NOE|New Testament spelling of Noah
 NOUGHT|Nothing
 NUMBERS|Old Testament book with lots of statistics
-NUN|Father of Joshua
+NUN|Father of Joshua
 NURSERY|Class for very young children
 OATH|A promise
 OBED|Son of Boaz and Ruth and father of Jesse
@@ -738,7 +738,7 @@ SALVATION|The greatest of all gifts
 SAM|Third eldest son of Lehi
 SAMARIA|Capital city of the northern kingdom of Israel
 SAMARITAN|People hated by the Jews at the time of Christ
-SAMSON|When his long hair was cut, violating his Nazirite vow, his strength was gone
+SAMSON|When his long hair was cut, violating his Nazirite vow, his strength was gone
 SAMUEL|A Lamanite prophet
 SANCTIFIED|To be made holy
 SAND|Where the foolish man built his house
@@ -867,7 +867,7 @@ TRUTH|Things as they really were, are, and will be
 TRY|To test or prove
 TWELVE|Number of tribes of Israel
 UNBELIEF|Lack of faith in the gospel
-UNCLEAN|Ritually or ceremonially impure or unfit
+UNCLEAN|Ritually or ceremonially impure or unfit
 UNITY|Work and understand as one
 UNSPOTTED|Free from sin and wickedness
 URIMANDTHUMMIM|An instrument prepared to assist man in obtaining revelation
@@ -876,7 +876,7 @@ VALIANT|Possessing or showing courage or determination
 VEIL|Separates us from premortal life and post-moral life
 VICARIOUS|For and in behalf of someone else
 VILE|Morally bad, wicked
-VIRTUE|A trait or quality that is deemed to be morally good
+VIRTUE|A trait or quality that is deemed to be morally good
 VISIONS|Revelations that involve visible manifestations
 VOID|In the beginning, the earth was without form, and ...
 VOW|A promise
@@ -927,6 +927,17 @@ ZEEZROM|The 'foremost' lawyer to accuse Amulek and Alma in Ammonihah
 ZENIFF|Led Nephites back to land of Lehi-Nephi
 ZENOS|Wrote the allegory of the tame and wild olive trees
 ZION|The pure in heart'
-ZIPPORAH|The wife of Moses, and the daughter of Jethro
+ZIPPORAH|The wife of Moses, and the daughter of Jethro
 ZONE|A large division in a mission
-ZORAM|Servant of Laban who joined with Nephi and Lehi to come to the promised land`;
+ZORAM|Servant of Laban who joined with Nephi and Lehi to come to the promised land
+CANAAN|Land promised to Abraham's descendants
+JOHNTHEBAPTIST|Preached in the wilderness
+LOTSWIFE|Was turned into a pillar of salt
+ZACCHAEUS|Climbed a tree to see Jesus
+SODOM|City destroyed along with Gomorrah
+SLING|Weapon used by David against Goliath
+LOAVES|Jesus fed five thousand with these
+RAINBOW|Symbol of God's promise to Noah
+STAFF|Shepherd's tool
+TENTMAKER|Paul's occupation
+SIX|Number of days of creation`;
