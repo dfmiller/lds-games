@@ -7,7 +7,7 @@
 <meta name="description" content="Match books of scripture to the standard works in this free LDS learning game.">
 <link rel="canonical" href="https://lds-games.vercel.app/games/StandardWorks">
 <meta name="robots" content="index, follow">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Cormorant+Garamond:wght@500;600;700&display=swap">
 <style>
 /* Colors: change these tokens to re-skin. Dark values are in the two blocks below. */
 :root{--bg:#e9efee;--panel:#fbfdfc;--ink:#12302d;--mute:#5d7a76;--line:#b9cbc7;--bold:#12302d;--sel:#ffd978;--peer:#dcebe8;--same:#bfe0d9;--given:#12302d;--mine:#1b6e8a;--err:#d64545;--btn:#12302d;--btnink:#f2faf8;
@@ -40,8 +40,11 @@ main #st{font-size:clamp(20px,5.5vw,26px);font-weight:600;color:var(--ink);margi
 #board .c span{min-width:0;max-width:100%}
 #board .c.gap{visibility:hidden;pointer-events:none}
 #board .c.vol,#board .c.bk{width:84%;height:auto;aspect-ratio:3/4;justify-self:center;align-self:center}
-#board .c.vol{color:#fff;xbackground:radial-gradient(#000 15%,transparent 16%) 0 0,radial-gradient(#000 15%,transparent 16%) 8px 8px,radial-gradient(rgba(255,255,255,.1) 15%,transparent 20%) 0 1px,radial-gradient(rgba(255,255,255,.1) 15%,transparent 20%) 8px 9px;background-color:#282828;background-size:16px 16px;box-shadow:4px 4px 4px grey}
+#board .c.vol{--gold:#d9c27f;color:var(--gold);background-color:#000;border-radius:2px;box-shadow:4px 4px 4px grey;align-items:flex-start;padding:16% 4% 4%;font-family:"Cormorant Garamond","EB Garamond",Garamond,Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.02em;line-height:1.2}
+#board .c.vol span{display:block;width:92%;margin:0 auto;padding:.3em 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+#board .c.vol.bom{background-color:#0f2f57}
 #board .c.bk{transform:translateY(50%);background:oldlace;color:#12302d;cursor:default;font-size:clamp(15px,4.4vw,22px)}
+#board .c.bk{background:#f6f2e8;color:#1c1c1c;font-family:"Times New Roman",Times,serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1;line-height:1.25}
 #board .c.rm5.up{transform:translateY(-25%) rotate(-5deg)}#board .c.rp5.up{transform:translateY(-25%) rotate(5deg)}
 #board .c.bom{transform:translateY(25%)}
 #board .c.vol.wrong{box-shadow:2px 2px 16px 1px #f33}
@@ -223,7 +226,7 @@ const G={
   lost(S){return false},
   statText(S){return S.err},
   started(S){return S.i>0},
-  hint(S){return 'Tap the Volume which contains this book \u00b7 '+Math.min(S.i+1,S.q.length)+' of '+S.q.length}
+  hint(S){return 'Tap the Volume which contains '+(S.q[Math.min(S.i,S.q.length-1)]||'this book')+' \u00b7 '+Math.min(S.i+1,S.q.length)+' of '+S.q.length}
 };
 /* ===================== ENGINE: leave as is ===================== */
 const $=s=>document.querySelector(s);
