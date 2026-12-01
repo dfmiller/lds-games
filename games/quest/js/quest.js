@@ -651,12 +651,6 @@
       'referrerpolicy="no-referrer"></iframe>' +
       '</div>' +
 
-      '<p class="hint">If the page above stays blank, the website ' +
-      'may not allow itself to be shown here. ' +
-      '<a href="' + url +
-      '" target="_blank" rel="noopener">' +
-      'Open the search in a new tab</a> instead.</p>' +
-
       '<p class="quote small">Or take ' + friend +
       '’s hunch: “' + pick(tone) + ' <strong>' +
       LETTERS[guess] + ': ' + escapeHtml(o.text) +
