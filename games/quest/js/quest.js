@@ -391,7 +391,6 @@
       b.classList.toggle('used', !g.lifelines[k]);
     });
 
-    el.walk.disabled = g.locked || g.over;
   }
 
   function renderQuestion() {
@@ -737,34 +736,6 @@
     renderQuestion();
   }
 
-  // -------------------------------------------------------------- turn back
-
-  function askWalk() {
-    showCard(
-      'Turn back?',
-
-      '<p>Abandon the journey here? Turning back means the quest is ' +
-      '<strong>failed</strong>.</p>',
-
-      null,
-      null,
-
-      [
-        {
-          label: 'Press on',
-          fn: function () {},
-          primary: true
-        },
-        {
-          label: 'Turn back',
-          fn: function () {
-            finish('walk');
-          }
-        }
-      ]
-    );
-  }
-
   // ---------------------------------------------------------------- finish
 
   function finish(how) {
@@ -789,15 +760,6 @@
         TOTAL + ' questions and have completed the quest!</p>';
 
       el.result.hidden = true;
-
-    } else if (how === 'walk') {
-      title = 'You Turned Back';
-
-      body =
-        '<p class="big">Quest Failed</p>' +
-        '<p>You abandoned the journey after reaching ' +
-        '<strong>' + escapeHtml(reached) +
-        '</strong>. The quest is lost.</p>';
 
     } else {
       var right = g.cur.options.find(function (o) {
@@ -838,12 +800,8 @@
 
     showCard(
       'Pioneer Quest',
-
-      leg.text +
-      '<p class="hint">You have four lifelines that can each be used once.</p>',
-
+      leg.text + '<p class="hint">Four lifelines are available, each may be used once.</p>',
       'Start',
-
       function () {
         drawQuestion();
         renderQuestion();
@@ -891,7 +849,6 @@
         'answers',
         'confirm',
         'result',
-        'walk',
         'modal'
       ].forEach(function (id) {
         el[id] = document.getElementById(id);
@@ -935,18 +892,6 @@
 
       $('[data-ll="switcher"]').addEventListener('click', function () {
         if (g.lifelines.switcher && !g.locked) useSwitch();
-      });
-
-      el.walk.addEventListener('click', function () {
-        if (!g.locked && !g.over) askWalk();
-      });
-
-      $('#ladderToggle').addEventListener('click', function () {
-        document.body.classList.toggle('ladder-open');
-      });
-
-      $('#ladderClose').addEventListener('click', function () {
-        document.body.classList.remove('ladder-open');
       });
 
       document.addEventListener('keydown', function (e) {

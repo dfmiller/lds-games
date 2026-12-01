@@ -120,11 +120,14 @@ const churchHistoryTrivia = {
     { answer: 'Tabernacle', question: 'What building on Temple Square became famous for its remarkable acoustics?' }
   ],
 
-  publicationsAndBooks: [
+  books: [
     { answer: 'Book of Mormon', question: 'What book was first published in 1830?' },
     { answer: 'Book of Commandments', question: 'What was the first collection of revelations intended for publication?' },
     { answer: 'Doctrine and Covenants', question: 'What book contains revelations received by Joseph Smith and other Church leaders?' },
     { answer: 'Pearl of Great Price', question: 'Which standard work includes the Book of Moses and the Book of Abraham?' },
+  ],
+
+  publications: [
     { answer: 'Times and Seasons', question: 'What newspaper was published in Nauvoo?' },
     { answer: 'The Deseret News', question: 'What newspaper began publication in Salt Lake City in 1850?' },
     { answer: 'The Millennial Star', question: 'What publication served Latter-day Saints in Great Britain?' },
@@ -141,41 +144,40 @@ const churchHistoryTrivia = {
     { answer: 'Quorum of the Twelve Apostles', question: 'What Church leadership body was organized in 1835?' },
     { answer: 'Perpetual Emigrating Fund', question: 'What organization helped members immigrate to Utah?' },
     { answer: 'Sunday School', question: 'What organization was established in the Salt Lake Valley in 1849 by Richard Ballantyne?' },
-    { answer: 'Deseret Telegraph Company', question: 'What company helped establish telegraph communication in Utah?' }
+    { answer: 'Deseret Telegraph Company', question: 'What helped establish telegraph communication in Utah?' }
   ],
 
   historicalEvents: [
     { answer: 'First Vision', question: 'What event occurred in a grove of trees near Palmyra, New York?' },
-    { answer: 'Restoration of the Aaronic Priesthood', question: 'What priesthood restoration occurred through John the Baptist?' },
-    { answer: 'Restoration of the Melchizedek Priesthood', question: 'What priesthood restoration is associated with Peter, James, and John?' },
-    { answer: 'Organization of the Church', question: 'What happened on April 6, 1830, in Fayette, New York?' },
-    { answer: 'Zion’s Camp', question: 'What 1834 expedition traveled from Ohio toward Missouri to assist displaced Saints?' },
-    { answer: 'Haun’s Mill Massacre', question: 'What tragic event occurred on October 30, 1838?' },
+    { answer: 'Restoration of the Aaronic Priesthood', question: 'What event occurred through John the Baptist?' },
+    { answer: 'Restoration of the Melchizedek Priesthood', question: 'What event is associated with Peter, James, and John?' },
+    { answer: 'Organization of the Church', question: 'What event occurred on April 6, 1830, in Fayette, New York?' },
+    { answer: 'Zion’s Camp', question: 'What 1834 event involved travel from Ohio toward Missouri to assist displaced Saints?' },
+    { answer: 'Haun’s Mill Massacre', question: 'What event occurred on October 30, 1838?' },
     { answer: 'Missouri Extermination Order', question: 'What order did Governor Lilburn W. Boggs issue in 1838?' },
     { answer: 'Dedication of the Kirtland Temple', question: 'What important event occurred on March 27, 1836?' },
-    { answer: 'Martyrdom of Joseph and Hyrum Smith', question: 'What happened at Carthage Jail on June 27, 1844?' },
-    { answer: 'Exodus from Nauvoo', question: 'What major migration began in 1846?' },
-    { answer: 'Pioneer arrival in Salt Lake Valley', question: 'What happened on July 24, 1847?' },
-    { answer: 'Completion of the transcontinental railroad', question: 'What transportation milestone occurred at Promontory Summit in 1869?' },
-    { answer: 'Organization of the Primary', question: 'What organization began in Farmington, Utah, in 1878?' },
+    { answer: 'Martyrdom of Joseph and Hyrum Smith', question: 'What event happened at Carthage Jail on June 27, 1844?' },
+    { answer: 'Exodus from Nauvoo', question: 'What event began in 1846?' },
+    { answer: 'Pioneer arrival in Salt Lake Valley', question: 'What event happened on July 24, 1847?' },
+    { answer: 'Completion of the transcontinental railroad', question: 'What occurred at Promontory Summit in 1869?' },
+    { answer: 'Children’s Primary', question: 'What began in Farmington, Utah, in 1878?' },
     { answer: 'The Manifesto', question: 'What 1890 declaration addressed the Church’s practice of plural marriage?' }
   ],
 
   objects: [
     { answer: 'Seer stone', question: 'What object did Joseph Smith use during portions of the Book of Mormon translation?' },
-    { answer: 'Gold plates', question: 'What records did Moroni deliver to Joseph Smith?' },
-    { answer: 'Sword of Laban', question: 'What weapon did Nephi use to kill Laban?' },
-    { answer: 'Liahona', question: 'What compass-like instrument guided Lehi’s family in the Book of Mormon?' },
-    { answer: 'Printing press', question: 'What equipment was destroyed during the attack on the Church’s printing establishment in Missouri?' },
-    { answer: 'Kirtland Safety Society notes', question: 'What financial instruments were associated with the failed Kirtland banking venture?' }
+    { answer: 'Sword of Laban', question: 'What did Nephi use to kill Laban?' },
+    { answer: 'Liahona', question: 'What instrument guided Lehi’s family in the Book of Mormon?' },
+    { answer: 'Printing press', question: 'What was destroyed during the attack on the Church’s printing establishment in Missouri?' },
+    { answer: 'Kirtland Safety Society notes', question: 'What items were associated with the failed Kirtland banking venture?' }
   ],
 
   articlesOfFaith: [
     { answer: '1st', question: 'Which Article of Faith is about the Godhead?' },
-    { answer: '2nd', question: 'Which Article teaches that people are punished for their own sins, not Adam’s transgression?' },
+    { answer: '2nd', question: 'Which Article of Faith teaches that people are punished for their own sins, not Adam’s transgression?' },
     { answer: '3rd', question: 'Which Article of Faith is about the Atonement of Christ?' },
     { answer: '4th', question: 'Which Article of Faith is about the first four principles and ordinances of the gospel?' },
-    { answer: '5th', question: 'Which Article explains that people must be called of God by prophecy and by the laying on of hands of those in authority?' },
+    { answer: '5th', question: 'Which Article of Faith explains that people must be called of God by prophecy and by the laying on of hands of those in authority?' },
     { answer: '6th', question: 'Which Article of Faith is about Church organization?' },
     { answer: '7th', question: 'Which Article of Faith is about Gifts of the spirit?' },
     { answer: '8th', question: 'Which Article of Faith is about the Bible and Book of Mormon?' },

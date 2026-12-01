@@ -29,7 +29,7 @@
 		--grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .08  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 	}
 	* { box-sizing: border-box; }
-	html, body { margin: 0; height: 100%; font-size: 24px ; }
+	html, body { margin: 0; height: 100%; font-size: 20px ; }
 	body {
 		font-family: var(--body-font);
 		color: var(--ink);
@@ -84,7 +84,7 @@
 	.topbar { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; justify-content: space-between; }
 	.lifelines { display: flex; gap: 24px; }
 	.ll {
-		min-width: 64px; height: 58px; padding: 0 6px; border-radius: 50%;
+		min-width: 64px; height: 58px; padding: 0 6px; border-radius: 25%;
 		border: 2px solid var(--brass-lo); outline: 2px solid var(--rule); outline-offset: 1px;
 		background: radial-gradient(circle at 35% 30%, var(--brass-hi), var(--brass-lo) 95%);
 		color: var(--ink);
@@ -110,13 +110,12 @@
 	}
 	.pill:not(:disabled):hover { background: var(--paper-dk); }
 	.pill:disabled { opacity: .45; }
-	#ladderToggle { display: none; }
 
 	/* ---------- status ---------- */
 	.status { text-align: center; line-height: 1.2; }
-	.status .leg { font-family: var(--sc-font); font-size: 1rem; letter-spacing: .12em; color: var(--red); }
+	.status .leg { font-family: var(--sc-font); font-size: .8rem; letter-spacing: .12em; color: var(--red); }
 	.status .prize { font-family: var(--sc-font); font-size: clamp(20px, 4.4vw, 30px); }
-	.status .qnum { font-size: 1rem; font-style: italic; color: var(--ink-soft); }
+	.status .qnum { font-size: .8rem; font-style: italic; color: var(--ink-soft); }
 
 	/* ---------- question & answers ---------- */
 	.board { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 12px; min-height: 0; overflow-y: auto; padding: 4px 2px; }
@@ -139,7 +138,7 @@
 	.hex::before { left: 8px; }
 	.hex::after  { right: 8px; transform: translateY(-50%) scaleX(-1); }
 
-	.answers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+	.answers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-height: 100%; overflow-y: auto; }
 	.answer {
 		display: block; width: 100%; text-align: left; padding: 0;
 		background: var(--paper-lt);
@@ -215,7 +214,7 @@
 		background: var(--paper-lt) var(--grain); border: 4px double var(--rule);
 		padding: 20px 1rem; text-align: center; box-shadow: 0 10px 40px rgba(0,0,0,.6), inset 0 0 28px rgba(139,94,40,.3);
 	}
-	.card h2 { margin: 0 0 10px; font-family: var(--display-font); font-weight: normal; letter-spacing: .04em; font-size: 48px; color: var(--red); }
+	.card h2 { margin: 0 0 10px; font-family: var(--display-font); font-weight: normal; letter-spacing: .04em; font-size: 36px; color: var(--red); }
 	.card p { margin: 8px 0; line-height: 1.4; text-align: left; }
 	.card p.big { text-align: center; font-family: var(--sc-font); font-size: 30px; color: var(--red); margin: 6px 0; }
 	.card p.quote { font-size: 32px; text-align: center; font-style: italic; }
@@ -259,7 +258,6 @@
 		.ll { min-width: 58px; height: 58px; font-size: 1rem; }
 		.ll small { font-size: 16px; }
 		.lifelines { gap: 16px; width: 100%;justify-content: space-between; }
-		#ladderToggle { display: inline-block; }
 		.ladder-panel {
 			position: fixed; inset: 0 0 0 auto; width: min(290px, 84vw);
 			transform: translateX(100%); transition: transform .25s; z-index: 5;
@@ -290,10 +288,6 @@
 					<button class="ll" data-ll="phone" title="Telegraph a Friend: they look it up on churchofjesuschrist.org">Telegraph<small>a friend</small></button>
 					<button class="ll" data-ll="audience" title="Ask the Company: a show of hands (pure chance)">Ask<small>the company</small></button>
 					<button class="ll" data-ll="switcher" title="Another Question">Another<small>question</small></button>
-				</div>
-				<div class="topright">
-					<button class="pill" id="ladderToggle" type="button">The Trail</button>
-					<button class="pill" id="walk" type="button">Turn back</button>
 				</div>
 			</div>
 
